@@ -1,0 +1,15 @@
+# Go
+/server/bin/
+*.exe
+*.test
+*.out
+
+# Env / secrets
+.env
+.env.local
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
